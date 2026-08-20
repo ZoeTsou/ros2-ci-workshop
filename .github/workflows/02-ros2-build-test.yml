@@ -48,6 +48,15 @@ jobs:
       - name: Test
         run: |
           source /opt/ros/jazzy/setup.bash
+
+          echo "=== pytest version ==="
+          python3 -m pytest --version
+
+          echo "=== tests pytest can see ==="
+          python3 -m pytest --collect-only -v turtle_guard/test
+
+          echo "=== colcon test ==="
+
           colcon test --packages-select turtle_guard --event-handlers console_direct+
 
       # `colcon test` returns 0 even when tests fail -- it only reports that it
