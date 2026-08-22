@@ -48,6 +48,7 @@ jobs:
       - name: Test
         run: |
           source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
 
           echo "=== pytest version ==="
           python3 -m pytest --version
