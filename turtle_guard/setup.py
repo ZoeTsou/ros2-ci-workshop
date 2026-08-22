@@ -12,9 +12,10 @@ setup(
         ('share/' + package_name, ['package.xml']),
     ],
     install_requires=['setuptools'],
+    tests_require=['pytest'],
     zip_safe=True,
     maintainer='Robotics Lab',
-    maintainer_email='lab@example.com',
+    maintainer_email='r14922076@ntu.edu.tw',
     description='A tiny velocity-limiting safety node, used as a CI/CD teaching example.',
     license='Apache-2.0',
     entry_points={
