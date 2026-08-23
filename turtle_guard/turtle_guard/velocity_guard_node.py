@@ -19,10 +19,10 @@ All of the interesting logic lives in :mod:`turtle_guard.safety` so that CI can
 test it without spinning up a ROS graph.
 """
 
+from geometry_msgs.msg import Twist
+
 import rclpy
 from rclpy.node import Node
-
-from geometry_msgs.msg import Twist
 
 from turtle_guard.safety import clamp_twist, is_stale
 
