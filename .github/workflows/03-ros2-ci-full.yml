@@ -30,6 +30,9 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ros:jazzy-ros-base
+    defaults:
+      run:
+        shell: bash
     strategy:
       fail-fast: false      # one failing linter must not hide the others
       matrix:
@@ -47,6 +50,9 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ros:${{ matrix.ros_distro }}-ros-base
+    defaults:
+      run:
+        shell: bash
     strategy:
       fail-fast: false
       matrix:
